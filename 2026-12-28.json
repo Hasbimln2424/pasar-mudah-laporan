@@ -1,19 +1,25 @@
 {
  "tanggal_bursa": "2026-12-28",
- "dibuat": "2026-12-28T21:30",
+ "dibuat": "2026-12-28T22:29",
  "sementara": false,
- "judul": "IHSG turun tipis 0,3%, tetapi rupiah yang mendekati titik terlemah setahun lebih perlu diwaspadai",
+ "judul": "IHSG turun tipis 0,3%, sementara rupiah di titik terlemah setahun dan serangan AS ke Kuba menambah risiko",
  "ringkasan": [
-  "IHSG, indeks yang merangkum harga saham di Bursa Efek Indonesia, ditutup di 5.174, turun 0,3%. Itu kecil dibanding gerak biasanya yang sekitar 1,2% sehari, jadi hari ini belum mengubah arah pasar.",
-  "Dalam seminggu IHSG masih naik 2,2%, tetapi dalam tiga bulan turun 15,8%. Posisinya di bawah harga rata-rata 20 hari (5.265) dan 50 hari (5.220), jadi pemulihannya belum terbukti.",
-  "Yang paling perlu diperhatikan adalah rupiah. Satu dolar AS kini Rp18.440, hanya Rp17 dari titik terlemah rupiah dalam setahun, yaitu Rp18.457. Belum ada laporan dari hari sebelumnya, jadi belum ada skenario lama yang bisa diperiksa."
+  "IHSG, indeks yang merangkum harga saham di Bursa Efek Indonesia, ditutup di 5.174, turun 0,3%. Itu kecil dibanding gerak biasanya yang sekitar 1,2% sehari. Dalam seminggu indeks masih naik 2,2%, tetapi dalam tiga bulan turun 15,8%.",
+  "Indeks masih di bawah harga rata-rata 20 hari (5.265) dan 50 hari (5.220), jadi pemulihannya belum terbukti. Belum ada laporan dari hari sebelumnya, sehingga belum ada skenario lama yang bisa diperiksa.",
+  "Yang paling perlu diperhatikan adalah rupiah. Pukul 21.55 WIB satu dolar AS bernilai Rp18.458, angka terlemah rupiah dalam setahun. Kabar baru lainnya adalah serangan udara AS ke Kuba, yang dampaknya ke pasar belum jelas."
  ],
  "faktor": [
   {
-   "judul": "Rupiah lemah dan bunga Amerika naik",
-   "isi": "Fakta: bank sentral AS menaikkan bunga pada 9 Desember menjadi 4,00%-4,25%. Dugaan: bunga AS yang tinggi membuat simpanan dalam dolar lebih menarik, sehingga rupiah dan saham Indonesia bisa ikut tertekan. Risalah rapat bank sentral AS juga termasuk yang ditunggu pasar pekan ini.",
+   "judul": "Rupiah tertekan dolar dan bunga Amerika",
+   "isi": "Fakta: bank sentral AS menaikkan bunga pada 9 Desember menjadi 4,00%-4,25%. Diberitakan: pelaku pasar memperkirakan peluang 85% bunga naik lagi pada Januari 2027. Dugaan: bunga AS yang tinggi membuat aset dolar lebih menarik, sehingga rupiah tertekan. Risalah (catatan rapat) bank sentral AS terbit Rabu, 30 Desember waktu AS. Presiden Prabowo menyatakan yakin rupiah akan segera menguat lagi.",
    "sumber": "CNBC Indonesia",
-   "link": "https://www.cnbcindonesia.com/market/20261228162209-17-797814/trump-sebut-musuh-paling-berbahaya-as-bukan-china-rusia-tapi-the-fed"
+   "link": "https://www.cnbcindonesia.com/market/20261228144939-17-797768/nilai-tukar-rupiah-ditutup-ke-posisi-rp18435-per-dolar-as"
+  },
+  {
+   "judul": "Serangan udara AS ke Kuba",
+   "isi": "Diberitakan: AS menyerang fasilitas militer di Havana pada Senin dini hari waktu setempat dan mengancam serangan lebih besar jika Kuba membalas. Rusia dan Iran mengecam. Sejumlah media mengaitkannya dengan pelemahan IHSG dan rupiah, tetapi itu belum terbukti. Sekitar pukul 22.20 WIB minyak justru turun 1,3% dan emas turun 1,1%. Indeks saham AS S&P 500 turun 0,4% saat perdagangan masih berjalan.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa"
   },
   {
    "judul": "Telkom menekan, BCA menahan",
@@ -22,22 +28,16 @@
    "link": "https://www.cnbcindonesia.com/market/20261228154949-17-797806/awal-pekan-ihsg-ditutup-melemah-030-ke-level-517386"
   },
   {
-   "judul": "Dividen BBRI dan BMRI bisa membuat harga turun secara wajar",
-   "isi": "Diberitakan: keduanya membagikan dividen interim (dividen sebelum tahun buku selesai) dengan total Rp33,1 triliun. Hari terakhir membeli agar berhak menerimanya adalah 30 Desember. Pada hari bursa berikutnya harga biasanya menyesuaikan turun, jadi penurunan saat itu belum tentu kabar buruk.",
-   "sumber": "Kontan",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcE9PNjZZeGhjWUxEeFFGeEZSUE9RR1FabjJSMXVQUXM4bWQyRWlFWHBjSEN0ODZxcnc1VGc3LXlpQmJudXQ4QTBOTkNEQW9yZlV2cWplNHg4Z0g3RWhzbzVDYmxGMVlmajdaUG5KQXg1UjdZYW9aclNmcjhhN1NScjRqVVMtbENBMTZrUjRacTVTV0FyTzZ3OHZkQ25YUnpTNlQ4TDBJOXVhMWZJTzVhdlFtTVU?oc=5"
-  },
-  {
    "judul": "Risiko perubahan status di indeks MSCI",
    "isi": "MSCI menyusun indeks yang dipakai banyak dana asing sebagai acuan. Lembaga pemeringkat Pefindo menyebut ancaman perubahan golongan pasar saham Indonesia di MSCI dapat memicu keluarnya modal asing dan menekan rupiah. Ini risiko, bukan keputusan yang sudah terjadi.",
    "sumber": "CNBC Indonesia",
-   "link": "https://www.cnbcindonesia.com/market/20261228165340-17-797841/dibayangi-jatuh-tempo-penerbitan-surat-utang-2027-diramal-rp170-t"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcE9PNjZZeGhjWUxEeFFGeEZSUE9RR1FabjJSMXVQUXM4bWQyRWlFWHBjSEN0ODZxcnc1VGc3LXlpQmJudXQ4QTBOTkNEQW9yZlV2cWplNHg4Z0g3RWhzbzVDYmxGMVlmajdaUG5KQXg1UjdZYW9aclNmcjhhN1NScjRqVVMtbENBMTZrUjRacTVTV0FyTzZ3OHZkQ25YUnpTNlQ4TDBJOXVhMWZJTzVhdlFtTVU?oc=5"
   }
  ],
  "skenario": [
   {
    "nama": "Menguat",
-   "syarat": "IHSG ditutup di atas 5.265, yaitu rata-rata 20 harinya, dan dolar AS tetap di bawah Rp18.457.",
+   "syarat": "IHSG ditutup di atas 5.265, yaitu rata-rata 20 harinya, dan dolar AS kembali di bawah Rp18.458.",
    "arti": "Kenaikan sejak pekan lalu berlanjut. Batas berikutnya yang akan diuji ada di sekitar 5.494, titik tertinggi 20 hari."
   },
   {
@@ -47,8 +47,8 @@
   },
   {
    "nama": "Melemah",
-   "syarat": "IHSG ditutup di bawah 5.030, titik terendah 20 hari. Dolar AS di atas Rp18.457 akan menambah tekanan.",
-   "arti": "Penurunan tiga bulan terakhir berlanjut, dan kenaikan pekan lalu ternyata hanya sementara."
+   "syarat": "IHSG ditutup di bawah 5.030, titik terendah 20 hari. Dolar AS yang terus naik di atas Rp18.458 akan menambah tekanan.",
+   "arti": "Penurunan tiga bulan terakhir berlanjut, dan kenaikan pekan lalu ternyata hanya sementara. Konflik AS dan Kuba yang membesar bisa menambah kegelisahan pasar."
   }
  ],
  "saham": {
@@ -64,7 +64,7 @@
   },
   "BMRI": {
    "kesimpulan": "Cenderung naik dan paling tenang di daftar ini, dengan gerak biasa sekitar 1,5% sehari. Harga 3.970 di atas rata-rata 20 dan 50 hari. Kredit diberitakan tumbuh 15,3% hingga November.",
-   "risiko": "PER 6,6x terlihat murah, tetapi laba 2025 hanya naik sekitar 1%. Dividen interim diberitakan Rp18,2 triliun, kira-kira 4,9% dari nilai pasarnya, jadi penyesuaian harga setelah tanggal dividen bisa cukup terasa.",
+   "risiko": "PER 6,6x terlihat murah, tetapi laba 2025 hanya naik sekitar 1%. Dividen 11,7% dihitung dari pembayaran tahun lalu dan belum tentu terulang. Dividen interim diberitakan Rp18,2 triliun, kira-kira 4,9% dari nilai pasarnya, jadi penyesuaian harga setelah tanggal dividen bisa cukup terasa.",
    "perhatikan": "Batas 20 hari di 3.700 dan 4.140, serta apakah pertumbuhan kredit ikut menaikkan laba."
   },
   "TLKM": {
@@ -83,8 +83,8 @@
    "perhatikan": "Apakah harga bisa kembali ke atas 2.454, rata-rata 200 harinya. Batas bawahnya 2.280."
   },
   "SMGR": {
-   "kesimpulan": "Paling lemah di daftar ini: turun 11,9% dalam sebulan. Harga 1.370 hanya Rp5 di atas titik terendah 20 hari.",
-   "risiko": "PBV 0,2x bukan otomatis murah. ROE (laba dibanding modal) hanya 0,4%, dan laba 2025 turun dari Rp720 miliar menjadi Rp191 miliar. Karena labanya tipis, PER mencapai 48x.",
+   "kesimpulan": "Paling lemah di daftar ini dalam sebulan: turun 11,9%. Hari ini turun 1,8% dan harga 1.370 hanya Rp5 di atas titik terendah 20 hari.",
+   "risiko": "PBV 0,2x bukan otomatis murah. ROE (laba dibanding modal) hanya 0,4%, dan laba 2025 turun dari Rp720 miliar menjadi Rp191 miliar. Karena labanya tipis, PER (harga dibanding laba) mencapai 48x. Dividen 7,0% berasal dari pembayaran yang lebih besar dari laba, jadi belum tentu terulang.",
    "perhatikan": "Batas 1.365. RSI 33 sudah dekat 30, batas yang sering disebut jenuh jual, tetapi saham bisa tetap lemah lama tanpa perbaikan laba."
   }
  },
