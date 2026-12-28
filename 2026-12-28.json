@@ -1,0 +1,95 @@
+{
+ "tanggal_bursa": "2026-12-28",
+ "dibuat": "2026-12-28T21:30",
+ "sementara": false,
+ "judul": "IHSG turun tipis 0,3%, tetapi rupiah yang mendekati titik terlemah setahun lebih perlu diwaspadai",
+ "ringkasan": [
+  "IHSG, indeks yang merangkum harga saham di Bursa Efek Indonesia, ditutup di 5.174, turun 0,3%. Itu kecil dibanding gerak biasanya yang sekitar 1,2% sehari, jadi hari ini belum mengubah arah pasar.",
+  "Dalam seminggu IHSG masih naik 2,2%, tetapi dalam tiga bulan turun 15,8%. Posisinya di bawah harga rata-rata 20 hari (5.265) dan 50 hari (5.220), jadi pemulihannya belum terbukti.",
+  "Yang paling perlu diperhatikan adalah rupiah. Satu dolar AS kini Rp18.440, hanya Rp17 dari titik terlemah rupiah dalam setahun, yaitu Rp18.457. Belum ada laporan dari hari sebelumnya, jadi belum ada skenario lama yang bisa diperiksa."
+ ],
+ "faktor": [
+  {
+   "judul": "Rupiah lemah dan bunga Amerika naik",
+   "isi": "Fakta: bank sentral AS menaikkan bunga pada 9 Desember menjadi 4,00%-4,25%. Dugaan: bunga AS yang tinggi membuat simpanan dalam dolar lebih menarik, sehingga rupiah dan saham Indonesia bisa ikut tertekan. Risalah rapat bank sentral AS juga termasuk yang ditunggu pasar pekan ini.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://www.cnbcindonesia.com/market/20261228162209-17-797814/trump-sebut-musuh-paling-berbahaya-as-bukan-china-rusia-tapi-the-fed"
+  },
+  {
+   "judul": "Telkom menekan, BCA menahan",
+   "isi": "Fakta: TLKM, BUMI, GOTO, BBRI, dan UNTR menjadi pemberat indeks, sedangkan BBCA ikut menahan penurunan. Tekanan bertambah setelah pukul 14.30. Bursa hanya buka tiga hari pekan ini, dan volume semua saham pantauan yang aktif di bawah rata-ratanya. Gerak harga saat sepi kurang kuat sebagai petunjuk arah.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://www.cnbcindonesia.com/market/20261228154949-17-797806/awal-pekan-ihsg-ditutup-melemah-030-ke-level-517386"
+  },
+  {
+   "judul": "Dividen BBRI dan BMRI bisa membuat harga turun secara wajar",
+   "isi": "Diberitakan: keduanya membagikan dividen interim (dividen sebelum tahun buku selesai) dengan total Rp33,1 triliun. Hari terakhir membeli agar berhak menerimanya adalah 30 Desember. Pada hari bursa berikutnya harga biasanya menyesuaikan turun, jadi penurunan saat itu belum tentu kabar buruk.",
+   "sumber": "Kontan",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcE9PNjZZeGhjWUxEeFFGeEZSUE9RR1FabjJSMXVQUXM4bWQyRWlFWHBjSEN0ODZxcnc1VGc3LXlpQmJudXQ4QTBOTkNEQW9yZlV2cWplNHg4Z0g3RWhzbzVDYmxGMVlmajdaUG5KQXg1UjdZYW9aclNmcjhhN1NScjRqVVMtbENBMTZrUjRacTVTV0FyTzZ3OHZkQ25YUnpTNlQ4TDBJOXVhMWZJTzVhdlFtTVU?oc=5"
+  },
+  {
+   "judul": "Risiko perubahan status di indeks MSCI",
+   "isi": "MSCI menyusun indeks yang dipakai banyak dana asing sebagai acuan. Lembaga pemeringkat Pefindo menyebut ancaman perubahan golongan pasar saham Indonesia di MSCI dapat memicu keluarnya modal asing dan menekan rupiah. Ini risiko, bukan keputusan yang sudah terjadi.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://www.cnbcindonesia.com/market/20261228165340-17-797841/dibayangi-jatuh-tempo-penerbitan-surat-utang-2027-diramal-rp170-t"
+  }
+ ],
+ "skenario": [
+  {
+   "nama": "Menguat",
+   "syarat": "IHSG ditutup di atas 5.265, yaitu rata-rata 20 harinya, dan dolar AS tetap di bawah Rp18.457.",
+   "arti": "Kenaikan sejak pekan lalu berlanjut. Batas berikutnya yang akan diuji ada di sekitar 5.494, titik tertinggi 20 hari."
+  },
+  {
+   "nama": "Bergerak datar",
+   "syarat": "IHSG ditutup di antara 5.030 dan 5.265.",
+   "arti": "Pasar masih menunggu kabar baru. Penyesuaian harga BBRI dan BMRI setelah tanggal dividen bisa ikut menahan indeks."
+  },
+  {
+   "nama": "Melemah",
+   "syarat": "IHSG ditutup di bawah 5.030, titik terendah 20 hari. Dolar AS di atas Rp18.457 akan menambah tekanan.",
+   "arti": "Penurunan tiga bulan terakhir berlanjut, dan kenaikan pekan lalu ternyata hanya sementara."
+  }
+ ],
+ "saham": {
+  "BBCA": {
+   "kesimpulan": "Paling kuat minggu ini: naik 7,1% dan berada di atas rata-rata 20 dan 50 hari. Laba 2025 juga naik, dari Rp54,8 triliun menjadi Rp57,5 triliun. Asing diberitakan membeli saham ini.",
+   "risiko": "Volume hari ini hanya 0,6x biasanya, jadi kenaikan hari ini belum didukung transaksi ramai. PBV (harga dibanding modal bersih) 2,6x, tertinggi di antara tiga bank pantauan. Harganya lebih peka kalau laba mengecewakan.",
+   "perhatikan": "Rata-rata 200 hari di 6.101, lalu titik tertinggi 20 hari di 6.200. Turun ke bawah 5.600 akan merusak kenaikan ini."
+  },
+  "BBRI": {
+   "kesimpulan": "Belum punya arah yang jelas. Harga 2.980 terjepit di antara rata-rata 50 hari (2.940) dan 20 hari (3.004). RSI 49, artinya dorongan naik dan turun hampir seimbang.",
+   "risiko": "PER (harga dibanding laba per saham) 8,0x terlihat murah, tetapi laba 2025 turun dari Rp59,9 triliun menjadi Rp56,7 triliun. Dividen 11,5% dihitung dari pembayaran tahun lalu dan memakai sekitar 92% laba, jadi belum tentu terulang.",
+   "perhatikan": "Harga setelah tanggal dividen 30 Desember, dan apakah titik terendah 20 hari di 2.790 bertahan."
+  },
+  "BMRI": {
+   "kesimpulan": "Cenderung naik dan paling tenang di daftar ini, dengan gerak biasa sekitar 1,5% sehari. Harga 3.970 di atas rata-rata 20 dan 50 hari. Kredit diberitakan tumbuh 15,3% hingga November.",
+   "risiko": "PER 6,6x terlihat murah, tetapi laba 2025 hanya naik sekitar 1%. Dividen interim diberitakan Rp18,2 triliun, kira-kira 4,9% dari nilai pasarnya, jadi penyesuaian harga setelah tanggal dividen bisa cukup terasa.",
+   "perhatikan": "Batas 20 hari di 3.700 dan 4.140, serta apakah pertumbuhan kredit ikut menaikkan laba."
+  },
+  "TLKM": {
+   "kesimpulan": "Turun 1,8% dan menjadi pemberat indeks, tetapi masih naik 6,5% dalam sebulan. Penurunan hari ini masih dalam gerak biasanya (2,2%) dan volumenya hanya 0,4x biasanya.",
+   "risiko": "Laba 2025 turun sekitar 22%, dari Rp22,4 triliun menjadi Rp17,5 triliun. Dividen yang dibayar Rp21,0 triliun, lebih besar dari labanya, sehingga dividen 9,9% sulit dianggap pasti.",
+   "perhatikan": "Rata-rata 50 hari di 2.083. Kalau harga turun melewatinya, pemulihan jangka pendek ikut melemah."
+  },
+  "ASII": {
+   "kesimpulan": "Pemulihan tiga bulannya paling kuat: naik 21,5% saat IHSG turun 15,8%. Harga 5.675 di atas rata-rata 20, 50, dan 200 hari.",
+   "risiko": "Laba 2025 turun sekitar 3%, jadi kenaikan harga ini belum didukung kenaikan laba tahunan. Volume hari ini hanya 0,4x biasanya, dan sebagian pemilik saham bisa mengambil untung.",
+   "perhatikan": "Titik tertinggi 20 hari di 5.900 dan terendah di 5.450. Selama di atas 5.450, pola naiknya belum rusak."
+  },
+  "ADRO": {
+   "kesimpulan": "Naik 0,4%, tetapi masih sedikit di bawah rata-rata 20, 50, dan 200 hari. Kenaikan seminggu 1,7% belum cukup untuk mengubah arah.",
+   "risiko": "Laba 2025 turun sekitar 68%, dari US$1,38 miliar menjadi US$448 juta. Dividen US$500 juta melebihi laba itu, jadi angka dividen 13,5% berisiko tidak terulang.",
+   "perhatikan": "Apakah harga bisa kembali ke atas 2.454, rata-rata 200 harinya. Batas bawahnya 2.280."
+  },
+  "SMGR": {
+   "kesimpulan": "Paling lemah di daftar ini: turun 11,9% dalam sebulan. Harga 1.370 hanya Rp5 di atas titik terendah 20 hari.",
+   "risiko": "PBV 0,2x bukan otomatis murah. ROE (laba dibanding modal) hanya 0,4%, dan laba 2025 turun dari Rp720 miliar menjadi Rp191 miliar. Karena labanya tipis, PER mencapai 48x.",
+   "perhatikan": "Batas 1.365. RSI 33 sudah dekat 30, batas yang sering disebut jenuh jual, tetapi saham bisa tetap lemah lama tanpa perbaikan laba."
+  }
+ },
+ "istilah": {
+  "nama": "Cum date dan ex date",
+  "arti": "Cum date adalah hari terakhir membeli saham agar berhak menerima dividen. Ex date adalah hari bursa berikutnya: pembeli mulai hari itu tidak mendapat dividen tersebut. Karena itu harga biasanya turun kira-kira sebesar dividennya. Contoh: saham Rp1.000 dengan dividen Rp50 cenderung dibuka di sekitar Rp950. Jadi membeli tepat sebelum cum date bukan untung gratis."
+ }
+}
