@@ -1,0 +1,89 @@
+{
+ "tanggal_bursa": "2026-12-29",
+ "dibuat": "2026-12-29T17:32",
+ "sementara": false,
+ "judul": "IHSG turun 1% karena saham tambang tertekan aturan baru, padahal bursa Asia lain naik",
+ "ringkasan": [
+  "IHSG, indeks yang merangkum harga saham di Bursa Efek Indonesia, ditutup di 5.121, turun 53 poin atau 1,0%. Pada siang hari indeks sempat jatuh ke 5.076. Bursa Asia lain justru naik: Nikkei di Jepang naik 1,4% dan Hang Seng di Hong Kong naik 0,5%.",
+  "Penurunan 1,0% ini hampir sebesar gerak biasa IHSG, yang sekitar 1,1% sehari. Indeks masih di bawah harga rata-rata 20 hari (5.255) dan 50 hari (5.219). Skenario kemarin yang terpenuhi adalah \"bergerak datar\", karena IHSG tetap di antara 5.030 dan 5.265. Tetapi turunnya 1% dalam sehari menunjukkan rentang itu terlalu lebar, dan dolar tidak kembali di bawah Rp18.458.",
+  "Besok adalah hari bursa terakhir tahun 2026. Saham tambang dan energi paling tertekan hari ini. Pukul 16.37 WIB satu dolar AS bernilai Rp18.460, dekat titik terlemah rupiah dalam setahun, yaitu Rp18.485."
+ ],
+ "faktor": [
+  {
+   "judul": "Aturan baru setoran tambang ke negara",
+   "isi": "Fakta: Kementerian Keuangan menerbitkan PMK 95 Tahun 2026 tentang penerimaan negara bukan pajak (PNBP) dari usaha tambang. Aturan ini menetapkan porsi negara paling sedikit 60% dari total manfaat sumber daya alam tambang. Fakta: sektor bahan baku turun 4,5% dan sektor energi turun 3,7%. AMMN dan MDKA masing-masing turun 6,7%. Diberitakan: analis Mirae Asset Sekuritas menilai aturan ini sebagai penyebab utama tekanan di bursa.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://www.cnbcindonesia.com/market/20261229155006-17-798158/ihsg-ditutup-melemah-103-ke-level-51206"
+  },
+  {
+   "judul": "Saham bank dan Telkom menahan penurunan",
+   "isi": "Fakta: BBRI, TLKM, BBNI, BMRI, dan EXCL menahan penurunan IHSG, sedangkan AMMN, ASII, SMMA, TPIA, dan MDKA paling menekan. Diberitakan: media membahas batas akhir membeli BBRI dan BMRI agar mendapat dividen interim, yaitu dividen yang dibagikan sebelum tahun buku selesai. Dugaan: sebagian pembeli masuk ke saham bank sebelum batas itu. Setelah batas lewat, harga biasanya turun kira-kira sebesar dividennya.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDFtd3lFb2Vsc1NWbGM3VDRxMkNUTkZEMnhidU1IZk9leTVUY0VoMEt3YjFGQWQ4OHc3Q1BZMnRSTWZsZW1DM0VWcU5Db0ZId1R3OGVxTk45U2t2S0wzZG5IcWljaFlsdkxKMjlUcmNPYllQU1JPb3d1dnJrWExwV016ck9uRFpVWFFxNTJMOHJsNEVaZ18ybTVQaUpmOEwzMEpKUFZrWDBFRnZnT2daSkctSUdPYl9ZcmVCM2Z1TWVvM3dreXhj0gHMAUFVX3lxTE1lS0dPRklyZHNPZndYazlOQVFJWWpqMm42S0RsbmlVcU5nb1Z0NFlqNTlXYURIc2t6YXJfSGlZMTZUVjVqRnkxaWJqQTJEcmdGT1NVNEdtYUpSMS1tVHlkaFZKWEZnQVZFcXdYZV9rci1qRFB3U2NrTzJBMUR3bHBIMDhYMWE4X2xWTkxqQnl5NlJaNTZER0FLMWpzTnN2WFo5TTlVLV9iaHBYNHlMdXNtdnBWcVZneHNPWjBUUVcxSDdXcm8wM05ucVphUQ?oc=5"
+  },
+  {
+   "judul": "Saham Indonesia dikeluarkan dari indeks global",
+   "isi": "Diberitakan: selain MSCI, penyusun indeks FTSE Russell, S&P Dow Jones Indices, dan MarketVector juga mengeluarkan sejumlah saham Indonesia dari indeks mereka. Banyak dana asing mengikuti indeks seperti ini. Dugaan: saham yang dikeluarkan berisiko dijual oleh dana-dana tersebut. Investor asing tetap tercatat membeli bersih Rp578 miliar pada sesi I, jadi tidak semua uang asing keluar.",
+   "sumber": "CNBC Indonesia",
+   "link": "https://www.cnbcindonesia.com/market/20261229131950-19-798085/empat-indeks-global-depak-saham-ri-transparansi-pasar-jadi-sorotan"
+  }
+ ],
+ "skenario": [
+  {
+   "nama": "Menguat",
+   "syarat": "IHSG ditutup di atas 5.174, yaitu penutupan kemarin.",
+   "arti": "Penurunan hari ini tertutup. Batas berikutnya ada di 5.255, rata-rata 20 hari."
+  },
+  {
+   "nama": "Bergerak datar",
+   "syarat": "IHSG ditutup di antara 5.076 dan 5.174.",
+   "arti": "Pasar menutup tahun tanpa arah baru. Turunnya harga BBRI dan BMRI setelah batas dividen bisa ikut menahan indeks."
+  },
+  {
+   "nama": "Melemah",
+   "syarat": "IHSG ditutup di bawah 5.076, titik terendah hari ini. Di bawah 5.030, titik terendah 20 hari ikut tertembus.",
+   "arti": "Tekanan dari saham tambang berlanjut, dan IHSG menutup 2026 di dekat titik terendahnya bulan ini."
+  }
+ ],
+ "saham": {
+  "BBCA": {
+   "kesimpulan": "Turun 0,4% ke 5.975, kecil dibanding gerak biasanya (2,3% sehari). Harganya masih di atas rata-rata 20 hari (5.939) dan 50 hari (5.571). Diberitakan: investor asing membeli BBCA sekitar Rp268 miliar pada 28 Desember.",
+   "risiko": "Harga masih di bawah rata-rata 200 hari (6.095) dan 27% di bawah puncak setahun. Volume hari ini hanya sekitar separuh dari biasanya.",
+   "perhatikan": "Apakah harga bertahan di atas 5.939. Batas 20 hari ada di 5.600 dan 6.200."
+  },
+  "BBRI": {
+   "kesimpulan": "Naik 2,0% ke 3.040, saham terkuat di pantauan hari ini. Kenaikannya sebesar gerak biasanya (1,9% sehari), dan BBRI termasuk penahan penurunan IHSG. Harganya kembali di atas rata-rata 20 hari (3.001) dan 50 hari (2.948).",
+   "risiko": "Setelah batas akhir dividen interim lewat, harga biasanya turun kira-kira sebesar dividennya. Harga masih di bawah rata-rata 200 hari (3.093).",
+   "perhatikan": "Gerak harga sesudah batas dividen. Batas 20 hari ada di 2.790 dan 3.150."
+  },
+  "BMRI": {
+   "kesimpulan": "Naik 0,8% ke 4.000, lebih kecil dari gerak biasanya (1,5% sehari). BMRI ikut menahan penurunan IHSG, dan harganya di atas rata-rata 20 hari (3.937) dan 50 hari (3.859).",
+   "risiko": "Sama seperti BBRI, harga biasanya turun setelah batas akhir dividen interim. Harga masih di bawah rata-rata 200 hari (4.202).",
+   "perhatikan": "Gerak harga sesudah batas dividen. Batas 20 hari ada di 3.700 dan 4.140."
+  },
+  "TLKM": {
+   "kesimpulan": "Naik 1,9% ke 2.180, hampir sebesar gerak biasanya (2,2% sehari), dan menutup penurunan kemarin. TLKM termasuk penahan IHSG hari ini. Dalam sebulan harganya naik 8,5%.",
+   "risiko": "Harga masih 45% di bawah puncak setahun dan jauh di bawah rata-rata 200 hari (2.574). Volume hari ini sekitar 60% dari biasanya.",
+   "perhatikan": "Apakah harga bertahan di atas rata-rata 20 hari (2.130). Batas 20 hari ada di 2.050 dan 2.220."
+  },
+  "ASII": {
+   "kesimpulan": "Turun 3,1% ke 5.500, hampir dua kali gerak biasanya (1,7% sehari). ASII termasuk saham yang paling menekan IHSG hari ini. Harganya turun di bawah rata-rata 20 hari (5.635), tetapi masih di atas rata-rata 200 hari (5.271).",
+   "risiko": "Berita yang kubaca tidak menjelaskan penyebab penurunannya. Dalam tiga bulan harga masih naik 17%, jadi ruang untuk ambil untung masih ada.",
+   "perhatikan": "Batas 20 hari di 5.400. Kalau tertembus, penurunannya bisa berlanjut."
+  },
+  "ADRO": {
+   "kesimpulan": "Turun 6,3% ke 2.230, saham terlemah di pantauan hari ini. Penurunan ini lebih dari dua kali gerak biasanya (2,6% sehari), dengan volume 2,6 kali rata-rata. Diberitakan: saham Adaro tertekan aturan baru PNBP tambang.",
+   "risiko": "Harga di bawah rata-rata 20, 50, dan 200 hari, dan hampir sama dengan titik terendah 20 hari (2.220). RSI 33 menunjukkan tekanan jual sudah besar, tetapi itu bukan tanda harga pasti berbalik.",
+   "perhatikan": "Apakah harga ditutup di bawah 2.220, dan penjelasan perusahaan soal dampak aturan baru ke labanya."
+  },
+  "SMGR": {
+   "kesimpulan": "Turun 0,7% ke 1.360, lebih kecil dari gerak biasanya (1,8% sehari). Dalam sebulan turun 12%, dan harganya dekat titik terendah 20 hari (1.340).",
+   "risiko": "Laba perusahaan sangat tipis: ROE (laba dibanding modal) hanya 0,4% di laporan tahunan terakhir. Harga 58% di bawah puncak setahun.",
+   "perhatikan": "Apakah harga ditutup di bawah 1.340."
+  }
+ },
+ "istilah": {
+  "nama": "Konstituen indeks",
+  "arti": "Konstituen adalah saham yang menjadi anggota sebuah indeks, misalnya indeks MSCI. Banyak dana investasi, terutama dana yang meniru indeks, wajib memegang anggota indeks itu. Kalau sebuah saham dikeluarkan, dana-dana tersebut biasanya menjualnya, sehingga harganya bisa tertekan."
+ }
+}
